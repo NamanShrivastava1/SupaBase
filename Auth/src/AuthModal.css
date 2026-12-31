@@ -1,0 +1,27 @@
+.auth-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+  display: grid;
+  place-items: center;
+  padding: 16px;
+  background: rgba(44, 28, 20, 0.45);
+}
+
+.auth-box {
+  display: grid;
+  gap: 12px;
+  width: min(360px, 100%);
+  padding: 28px;
+  border-radius: 24px;
+  background: var(--paper);
+  box-shadow: var(--shadow);
+}
+
+.auth-box input,
+.auth-box select {
+  font: inherit;
+  padding: 11px 14px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
